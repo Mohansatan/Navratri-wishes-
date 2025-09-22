@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>नवरात्रि की शुभकामनाएँ</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            background: linear-gradient(135deg, #FF9933, #FF5733, #FFC300);
+            background-size: 200% 200%;
+            animation: gradientAnimation 15s ease infinite;
+            margin: 0;
+            padding: 20px;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        @keyframes gradientAnimation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* --- विज्ञापन स्लॉट के लिए अपडेटेड स्टाइल --- */
+        .ad-container {
+            width: 468px;
+            height: 60px;
+            max-width: 100%; /* यह सुनिश्चित करता है कि विज्ञापन छोटी स्क्रीन पर ओवरफ्लो न हो */
+            margin: 25px auto;
+            background-color: rgba(255, 255, 255, 0.7);
+            
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #555;
+            font-size: 1em;
+            border-radius: none;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 2;
+            overflow: visible; /* यह सुनिश्चित करता है कि विज्ञापन का कंटेंट बाहर न जाए */
+        }
+
+        .container {
+            max-width: 550px;
+            margin: 20px auto;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            border: 2px solid #fff;
+            position: relative;
+            z-index: 2;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        .greeting {
+            display: none;
+            font-size: 2.5em;
+            font-weight: 700;
+            color: #c0392b;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+            margin: 20px 0;
+            animation: fadeInDown 1.5s;
+        }
+        
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .from-sender { font-size: 0.7em; color: #e67e22; }
+        .input-section { margin-top: 30px; }
+        .input-section h3 { color: #444; font-weight: 600; }
+
+        input[type="text"] {
+            width: calc(100% - 24px); padding: 14px;
+            font-size: 1.1em; border: 2px solid #f39c12;
+            border-radius: 10px; box-shadow: inset 0 2px 4px rgba(0,0,0,0.06);
+        }
+
+        button {
+            padding: 14px 30px; font-size: 1.2em; color: #fff;
+            background: #e74c3c; border: none; border-radius: 10px;
+            cursor: pointer; margin-top: 20px;
+            transition: transform 0.2s, background-color 0.3s;
+            font-weight: bold; display: inline-block;
+        }
+
+        button:hover { background: #c0392b; transform: scale(1.05); }
+
+        #link-container { margin-top: 30px; display: none; }
+        #fallback-text { color: #555; font-size: 0.9em; }
+
+        #shareable-link {
+            width: calc(100% - 24px); padding: 12px; font-size: 1em;
+            border: 1px dashed #c0392b; border-radius: 8px;
+            background-color: #fdf2e9; color: #333; font-weight: 500;
+        }
+        
+        .firecracker {
+            position: absolute; width: 4px; height: 4px;
+            background: #ffd700; border-radius: 50%;
+            box-shadow: 0 0 10px #ffd700, 0 0 20px #ff8c00, 0 0 30px #ff4500;
+            animation: burst 1s ease-out forwards;
+            pointer-events: none; z-index: 1;
+        }
+
+        @keyframes burst {
+            0% { transform: scale(0.1); opacity: 1; }
+            100% { transform: scale(3); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ======================= टॉप विज्ञापन स्लॉट (468x60) ======================= -->
+    <div id="ad-slot-top" class="ad-container">
+     <script type="text/javascript">
+	atOptions = {
+		'key' : '3d222d6c6a93439e06d8a2ba27cfad62',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/3d222d6c6a93439e06d8a2ba27cfad62/invoke.js"></script>   
+       
+    </div>
+    <!-- =============================================================== -->
+
+
+    <div class="container">
+        <div id="greeting-message" class="greeting"></div>
+         <h3>नवरात्रि की शुभकामनाएं </h3>
+
+        <img src="original.gif" alt="Durga GIF Animation">
+
+        <div class="input-section">
+            <h3>अपना नाम याँ लिखें</h3>
+            <input type="text" id="sender-name" placeholder="आपका पूरा नाम...">
+            <br>
+            <button onclick="generateAndShare()">लिंक बनाएं और शेयर करें</button>
+        </div>
+
+        <div id="link-container">
+            <p id="fallback-text">आपका ब्राउज़र ऑटो-शेयरिंग सपोर्ट नहीं करता। कृपया लिंक को कॉपी करके शेयर करें।</p>
+            <input type="text" id="shareable-link" readonly>
+        </div>
+    </div>
+
+    
+    <!-- ======================= बॉटम विज्ञापन स्लॉट (468x60) ======================= -->
+    <div id="ad-slot-bottom" class="ad-container">
+      <script type="text/javascript">
+	atOptions = {
+		'key' : '3d222d6c6a93439e06d8a2ba27cfad62',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/3d222d6c6a93439e06d8a2ba27cfad62/invoke.js"></script> 
+    </div>
+    <!-- =============================================================== -->
+
+
+    <script>
+        window.onload = function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const name = urlParams.get('name');
+
+            if (name && name.trim() !== '') {
+               const greetingElement = document.getElementById('greeting-message');
+                greetingElement.innerHTML = `Happy Navratri <br><span class="from-sender">from ${decodeURIComponent(name)}</span>`;
+                greetingElement.style.display = 'block';
+                startFireworks();
+            }
+        };
+
+        async function generateAndShare() {
+            const nameInput = document.getElementById('sender-name');
+            const name = nameInput.value.trim();
+
+            if (!name) {
+                alert('कृपया अपना नाम दर्ज करें!');
+                return;
+            }
+
+            const baseUrl = window.location.href.split('?')[0];
+            const newLink = `${baseUrl}?name=${encodeURIComponent(name)}`;
+            const shareText = `आपको ${name} की तरफ से नवरात्रि की हार्दिक शुभकामनाएँ!`;
+
+            if (navigator.share) {
+                try {
+                    await navigator.share({
+                        title: 'नवरात्रि की शुभकामनाएँ',
+                        text: shareText,
+                        url: newLink,
+                    });
+                } catch (error) {
+                    console.error('Error sharing:', error);
+                }
+            } else {
+                const linkContainer = document.getElementById('link-container');
+                const shareableLinkInput = document.getElementById('shareable-link');
+                shareableLinkInput.value = newLink;
+                linkContainer.style.display = 'block';
+            }
+        }
+
+        function startFireworks() {
+            const fireworksCount = 40;
+            for (let i = 0; i < fireworksCount; i++) {
+                setTimeout(createFirecracker, Math.random() * 2000);
+            }
+        }
+
+        function createFirecracker() {
+            const firecracker = document.createElement('div');
+            firecracker.className = 'firecracker';
+            const x = Math.random() * window.innerWidth;
+            const y = Math.random() * window.innerHeight;
+            firecracker.style.left = `${x}px`;
+            firecracker.style.top = `${y}px`;
+            document.body.appendChild(firecracker);
+            setTimeout(() => { firecracker.remove(); }, 1000);
+        }
+    </script>
+
+</body>
+</html>
